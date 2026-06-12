@@ -3,6 +3,10 @@
 Uma página com a animação de uma tulipa brotando da terra e florescendo,
 feita só com **HTML, CSS e SVG** (sem dependências).
 
+## 🔗 Site no ar
+
+**https://flor-ochre.vercel.app**
+
 ## Rodar localmente
 
 Abra o arquivo `index.html` no navegador. Não precisa instalar nada.
